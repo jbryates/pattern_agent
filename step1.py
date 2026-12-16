@@ -13,7 +13,7 @@ client = OpenAI()
 
 # Define the chat agent's role
 response = client.chat.completions.create(
-    model="gpt-5-mini", 
+    model="gpt-6-luna", 
     messages=[
         {"role": "user", "content": "Explain what an AI agent is in five words."}
         ],

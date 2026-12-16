@@ -21,7 +21,7 @@ while True:
     messages.append({"role": "user", "content": user_input})
 
     response = client.chat.completions.create(
-        model="gpt-5-mini", 
+        model="gpt-6-luna", 
         messages=messages,
     )
     reply = response.choices[0].message.content
